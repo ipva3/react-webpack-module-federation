@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "outDir": "dist",
+    "strict": true,
+    "alwaysStrict": true,
+    "moduleResolution": "bundler",
+    "esModuleInterop": true,
+    "module": "esnext",
+    "target": "esnext",
+    "jsx": "react-jsx",
+    "paths": {
+      "*": ["./@mf-types/*"]
+    }
+  },
+  "include": ["src", "@mf-types"],
+  "exclude": ["node_modules"]
+}

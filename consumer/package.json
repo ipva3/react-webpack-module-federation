@@ -1,0 +1,26 @@
+{
+  "name": "consumer",
+  "version": "0.0.0",
+  "scripts": {
+    "start": "webpack server -c ./webpack.config.js",
+    "build": "npm run clean && webpack build -c ./webpack.config.js",
+    "clean": "rimraf dist"
+  },
+  "dependencies": {
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "shared-package": "file:../shared-package-0.0.0.tgz"
+  },
+  "devDependencies": {
+    "@module-federation/enhanced": "^0.22.1",
+    "@types/react": "^18.0.0",
+    "@types/react-dom": "^18.0.0",
+    "html-webpack-plugin": "^5.6.5",
+    "rimraf": "^6.1.2",
+    "ts-loader": "^9.5.4",
+    "typescript": "^5.9.3",
+    "webpack": "^5.104.1",
+    "webpack-cli": "^6.0.1",
+    "webpack-dev-server": "^5.2.2"
+  }
+}
